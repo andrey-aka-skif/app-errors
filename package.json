@@ -61,7 +61,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@vitest/coverage-v8": "^5.1.2",
-    "@vitest/eslint-plugin": "^1.6.28",
+    "@vitest/eslint-plugin": "^1.6.30",
     "@vitest/ui": "^5.0.0",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
@@ -70,10 +70,10 @@
     "publint": "^0.3.25",
     "terser": "^5.51.4",
     "typedoc": "^0.28.20",
-    "typedoc-plugin-markdown": "^4.14.1",
+    "typedoc-plugin-markdown": "^4.14.2",
     "typedoc-vitepress-theme": "^1.1.4",
     "typescript": "^6.0.3",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vitepress": "^2.0.0-alpha.21",
     "vitest": "^5.0.0"
   }
